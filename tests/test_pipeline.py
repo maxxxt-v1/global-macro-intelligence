@@ -180,7 +180,12 @@ def test_top2_and_threshold_exact():
     cards = [{"id": str(i), "score": score, "category": "經"} for i, score in enumerate([6, 7, 8, 9, 10])]
     chosen = editor.select_top(cards)
     assert [c["score"] for c in chosen] == [10, 9]
-    assert not editor.select_top([{ "id": "x", "score": 6, "category": "經"}])
+    assert [c["score"] for c in editor.select_top([{ "id": "x", "score": 6, "category": "經"}])] == [6]
+    chosen = editor.select_top([
+        {"id": "standard", "score": 8, "category": "經"},
+        {"id": "fallback-fashion", "score": 5, "category": "Fashion"},
+    ])
+    assert {c["category"] for c in chosen} == {"經", "Fashion"}
 
 
 def test_medical_gate_and_policy_exclusion():
@@ -373,7 +378,7 @@ def test_jinja_render_and_static_copy(tmp_path):
     result = render.render_site(tmp_path, snapshot())
     assert result["html"] == "ok"
     assert (tmp_path / "site/styles.css").read_text() == "body {}"
-    assert "文|體|藝|醫|科|經|藝人" in (tmp_path / "site/index.html").read_text()
+    assert "文|體|藝|醫|科|經|Fashion" in (tmp_path / "site/index.html").read_text()
 
 
 def test_no_ai_run_retains_good_snapshot(monkeypatch, tmp_path):
@@ -422,7 +427,7 @@ def test_partial_without_selected_cards_retains_snapshot():
 def test_render_score_policy_rejects_invalid_cache():
     value = snapshot()
     value["cards"][0]["score"] = 6
-    assert render.clean_data(value)["cards"] == []
+    assert len(render.clean_data(value)["cards"]) == 1
     value["cards"][0]["score"] = True
     assert render.clean_data(value)["cards"] == []
 
