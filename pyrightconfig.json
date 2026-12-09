@@ -1,0 +1,6 @@
+{
+  "include": ["pipeline", "scripts", "tests"],
+  "extraPaths": ["."],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "basic"
+}
