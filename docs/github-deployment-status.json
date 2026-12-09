@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-09T03:28:10Z",
+  "repository": "https://github.com/maxxxt-v1/global-macro-intelligence",
+  "public_api_status": 200,
+  "deployed": true,
+  "workflow_run": {
+    "id": 48220922308,
+    "url": "https://github.com/maxxxt-v1/global-macro-intelligence/actions/runs/48220922308",
+    "commit": "e84d0e59795fda92014563e5f9f18c53bf770f2a",
+    "collect_build": "success",
+    "deploy": "success"
+  },
+  "pages_url": "https://maxxxt-v1.github.io/global-macro-intelligence/",
+  "pages_http_status": 200,
+  "pages_title": "觀局 Macro Intelligence｜每日情報報刊",
+  "pages_bytes": 51181,
+  "secrets_written_to_github": false,
+  "openrouter_status_in_run": "needs_key",
+  "blocker": "OPENROUTER_API_KEY 尚未寫入 GitHub Actions Secrets；本次遠端流程以無金鑰保守降級，產出 0 張 AI 卡片。"
+}
