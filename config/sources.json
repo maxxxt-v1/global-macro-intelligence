@@ -1,53 +1,845 @@
 {
   "freshness_hours": 48,
   "future_tolerance_minutes": 15,
-  "candidate_limit": 140,
+  "candidate_limit": 160,
   "concurrency": 6,
   "sources": [
-    {"id":"bbc_world","name":"BBC World","url":"https://feeds.bbci.co.uk/news/world/rss.xml","category":"文","region":"global","channel":"rss","limit":12,"allowed_publishers":[{"name":"BBC","domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"bbc_business","name":"BBC Business","url":"https://feeds.bbci.co.uk/news/business/rss.xml","category":"經","region":"global","channel":"rss","limit":12,"allowed_publishers":[{"name":"BBC","domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"bbc_technology","name":"BBC Technology","url":"https://feeds.bbci.co.uk/news/technology/rss.xml","category":"科","region":"global","channel":"rss","limit":12,"allowed_publishers":[{"name":"BBC","domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"bbc_sports","name":"BBC Sport","url":"https://feeds.bbci.co.uk/sport/rss.xml","category":"體","region":"global","channel":"rss","limit":12,"allowed_publishers":[{"name":"BBC","domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"nature_medicine_aop","name":"Nature Medicine AOP","url":"https://feeds.nature.com/nm/rss/aop","category":"醫","region":"global","channel":"rss","limit":12,"allowed_publishers":[{"name":"Nature Medicine","domains":["nature.com"]}]},
-    {"id":"nature_medicine_current","name":"Nature Medicine","url":"https://feeds.nature.com/nm/rss/current","category":"醫","region":"global","channel":"rss","limit":8,"allowed_publishers":[{"name":"Nature Medicine","domains":["nature.com"]}]},
-    {"id":"hk_gov_press","name":"香港政府新聞稿","url":"https://www.info.gov.hk/gia/rss/general_en.xml","category":"經","region":"HK","channel":"rss","limit":12,"allowed_publishers":[{"name":"香港政府","domains":["info.gov.hk","news.gov.hk"]}]},
-    {"id":"hk_health","name":"香港政府健康與社區","url":"https://www.news.gov.hk/en/categories/health/html/articlelist.rss.xml","category":"醫","region":"HK","channel":"rss","limit":10,"allowed_publishers":[{"name":"news.gov.hk","domains":["news.gov.hk"]}]},
-    {"id":"hkma_press","name":"香港金融管理局","url":"https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml","category":"經","region":"HK","channel":"rss","limit":12,"allowed_publishers":[{"name":"HKMA","domains":["hkma.gov.hk"]}]},
-    {"id":"fda_press","name":"FDA 新聞稿","url":"https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml","category":"醫","region":"US","channel":"rss","limit":10,"allowed_publishers":[{"name":"FDA","domains":["fda.gov"]}]},
-    {"id":"fda_medwatch","name":"FDA MedWatch","url":"https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml","category":"醫","region":"US","channel":"rss","limit":10,"allowed_publishers":[{"name":"FDA","domains":["fda.gov"]}]},
-    {"id":"who_news","name":"WHO 官方新聞（可能陳舊）","url":"https://www.who.int/rss-feeds/news-english.xml","category":"醫","region":"global","channel":"rss","limit":10,"allowed_publishers":[{"name":"WHO","domains":["who.int"]}]},
-    {"id":"lcsd_culture","name":"香港康文署（可能缺少日期）","url":"https://www.lcsd.gov.hk/en/emagazine/emag_rss.xml","category":"藝","region":"HK","channel":"rss","limit":8,"allowed_publishers":[{"name":"LCSD","domains":["lcsd.gov.hk"]}]},
-    {"id":"rthk_sport","name":"香港電台體育","url":"https://rthk.hk/rthk/news/rss/e_expressnews_esport.xml","category":"體","region":"HK","channel":"rss","limit":10,"allowed_publishers":[{"name":"RTHK","domains":["rthk.hk","rthk.org.hk"]}]},
-    {"id":"reuters_google","name":"Reuters 經 Google News 搜尋","url":"https://news.google.com/rss/search?q=site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen","category":"經","region":"global","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]}]},
-    {"id":"sector_culture_global","name":"全球文化權威來源搜尋","url":"https://news.google.com/rss/search?q=%28culture+education+heritage+policy%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen","category":"文","region":"global","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"BBC","aliases":["BBC News","BBC.com"],"domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"sector_sport_global","name":"全球體育治理權威來源搜尋","url":"https://news.google.com/rss/search?q=%28sport+governance+rights+Olympics%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen","category":"體","region":"global","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"BBC","aliases":["BBC News","BBC.com","BBC Sport"],"domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"sector_art_global","name":"全球藝術產業權威來源搜尋","url":"https://news.google.com/rss/search?q=%28art+film+music+industry+policy%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen","category":"藝","region":"global","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"BBC","aliases":["BBC News","BBC.com"],"domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"sector_medical_global","name":"全球醫療權威來源搜尋","url":"https://news.google.com/rss/search?q=%28phase+III+approval+public+health+insurance%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen","category":"醫","region":"global","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"BBC","aliases":["BBC News","BBC.com"],"domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"sector_tech_global","name":"全球科技權威來源搜尋","url":"https://news.google.com/rss/search?q=%28technology+science+AI+regulation%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen","category":"科","region":"global","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"BBC","aliases":["BBC News","BBC.com"],"domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"sector_economy_global","name":"全球宏觀經濟權威來源搜尋","url":"https://news.google.com/rss/search?q=%28central+bank+trade+economy+merger%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen","category":"經","region":"global","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"BBC","aliases":["BBC News","BBC.com"],"domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"sector_people_global","name":"全球藝人產業治理權威來源搜尋","url":"https://news.google.com/rss/search?q=%28actor+musician+celebrity+court+contract%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen","category":"藝人","region":"global","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"BBC","aliases":["BBC News","BBC.com"],"domains":["bbc.com","bbc.co.uk"]}]},
-    {"id":"sector_culture_asia","name":"香港亞洲文化搜尋","url":"https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28culture+education+heritage%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen","category":"文","region":"Asia/HK","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"RTHK","aliases":["RTHK News","香港電台"],"domains":["rthk.hk","rthk.org.hk"]}]},
-    {"id":"sector_sport_asia","name":"香港亞洲體育搜尋","url":"https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28sport+governance+Olympics%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen","category":"體","region":"Asia/HK","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"RTHK","aliases":["RTHK News","香港電台"],"domains":["rthk.hk","rthk.org.hk"]}]},
-    {"id":"sector_art_asia","name":"香港亞洲藝術搜尋","url":"https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28art+film+music+industry%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen","category":"藝","region":"Asia/HK","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"RTHK","aliases":["RTHK News","香港電台"],"domains":["rthk.hk","rthk.org.hk"]}]},
-    {"id":"sector_medical_asia","name":"香港亞洲醫療搜尋","url":"https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28phase+III+approval+public+health+insurance%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen","category":"醫","region":"Asia/HK","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"RTHK","aliases":["RTHK News","香港電台"],"domains":["rthk.hk","rthk.org.hk"]}]},
-    {"id":"sector_tech_asia","name":"香港亞洲科技搜尋","url":"https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28technology+science+AI+policy%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen","category":"科","region":"Asia/HK","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"RTHK","aliases":["RTHK News","香港電台"],"domains":["rthk.hk","rthk.org.hk"]}]},
-    {"id":"sector_economy_asia","name":"香港亞洲宏觀經濟搜尋","url":"https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28central+bank+trade+economy+merger%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen","category":"經","region":"Asia/HK","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"RTHK","aliases":["RTHK News","香港電台"],"domains":["rthk.hk","rthk.org.hk"]}]},
-    {"id":"sector_people_asia","name":"香港亞洲藝人產業治理搜尋","url":"https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28actor+musician+court+contract%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen","category":"藝人","region":"Asia/HK","channel":"google_news","limit":12,"allowed_publishers":[{"name":"Reuters","domains":["reuters.com"]},{"name":"RTHK","aliases":["RTHK News","香港電台"],"domains":["rthk.hk","rthk.org.hk"]}]},
-    {"id":"trends_hk","name":"Google Trends HK 地區熱搜樣本","url":"https://trends.google.com/trending/rss?geo=HK","category":"文","region":"HK","channel":"trends","limit":8,"allowed_publishers":[]},
-    {"id":"trends_us","name":"Google Trends US 地區熱搜樣本","url":"https://trends.google.com/trending/rss?geo=US","category":"文","region":"US","channel":"trends","limit":8,"allowed_publishers":[]},
-    {"id":"trends_gb","name":"Google Trends GB 地區熱搜樣本","url":"https://trends.google.com/trending/rss?geo=GB","category":"文","region":"GB","channel":"trends","limit":8,"allowed_publishers":[]},
-    {"id":"trends_jp","name":"Google Trends JP 地區熱搜樣本","url":"https://trends.google.com/trending/rss?geo=JP","category":"文","region":"JP","channel":"trends","limit":8,"allowed_publishers":[]},
-    {"id":"trends_tw","name":"Google Trends TW 地區熱搜樣本","url":"https://trends.google.com/trending/rss?geo=TW","category":"文","region":"TW","channel":"trends","limit":8,"allowed_publishers":[]},
-    {"id":"trends_sg","name":"Google Trends SG 地區熱搜樣本","url":"https://trends.google.com/trending/rss?geo=SG","category":"文","region":"SG","channel":"trends","limit":8,"allowed_publishers":[]},
-    {"id":"reddit_world","name":"Reddit r/worldnews hot 社群觀察","url":"https://www.reddit.com/r/worldnews/hot.json?limit=12","rss_url":"https://www.reddit.com/r/worldnews/hot/.rss","category":"文","region":"global","channel":"reddit","limit":8,"allowed_publishers":[]},
-    {"id":"reddit_technology","name":"Reddit r/technology hot 社群觀察","url":"https://www.reddit.com/r/technology/hot.json?limit=12","rss_url":"https://www.reddit.com/r/technology/hot/.rss","category":"科","region":"global","channel":"reddit","limit":8,"allowed_publishers":[]},
-    {"id":"reddit_hk","name":"Reddit r/HongKong hot 社群觀察","url":"https://www.reddit.com/r/HongKong/hot.json?limit=12","rss_url":"https://www.reddit.com/r/HongKong/hot/.rss","category":"文","region":"HK","channel":"reddit","limit":8,"allowed_publishers":[]},
-    {"id":"hn_top","name":"Hacker News top stories 社群觀察","url":"https://hacker-news.firebaseio.com/v0/topstories.json","category":"科","region":"global","channel":"hn","limit":8,"allowed_publishers":[]},
-    {"id":"youtube_hk","name":"YouTube HK mostPopular 地區樣本","url":"https://www.googleapis.com/youtube/v3/videos","category":"藝","region":"HK","channel":"youtube","limit":8,"allowed_publishers":[]},
-    {"id":"youtube_us","name":"YouTube US mostPopular 地區樣本","url":"https://www.googleapis.com/youtube/v3/videos","category":"藝","region":"US","channel":"youtube","limit":8,"allowed_publishers":[]},
-    {"id":"youtube_gb","name":"YouTube GB mostPopular 地區樣本","url":"https://www.googleapis.com/youtube/v3/videos","category":"藝","region":"GB","channel":"youtube","limit":8,"allowed_publishers":[]},
-    {"id":"youtube_jp","name":"YouTube JP mostPopular 地區樣本","url":"https://www.googleapis.com/youtube/v3/videos","category":"藝","region":"JP","channel":"youtube","limit":8,"allowed_publishers":[]},
-    {"id":"youtube_tw","name":"YouTube TW mostPopular 地區樣本","url":"https://www.googleapis.com/youtube/v3/videos","category":"藝","region":"TW","channel":"youtube","limit":8,"allowed_publishers":[]},
-    {"id":"youtube_sg","name":"YouTube SG mostPopular 地區樣本","url":"https://www.googleapis.com/youtube/v3/videos","category":"藝","region":"SG","channel":"youtube","limit":8,"allowed_publishers":[]}
+    {
+      "id": "bbc_world",
+      "name": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "category": "文",
+      "region": "global",
+      "channel": "rss",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "BBC",
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbc_business",
+      "name": "BBC Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "category": "經",
+      "region": "global",
+      "channel": "rss",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "BBC",
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbc_technology",
+      "name": "BBC Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "category": "科",
+      "region": "global",
+      "channel": "rss",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "BBC",
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbc_sports",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "category": "體",
+      "region": "global",
+      "channel": "rss",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "BBC",
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nature_medicine_aop",
+      "name": "Nature Medicine AOP",
+      "url": "https://feeds.nature.com/nm/rss/aop",
+      "category": "醫",
+      "region": "global",
+      "channel": "rss",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Nature Medicine",
+          "domains": [
+            "nature.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nature_medicine_current",
+      "name": "Nature Medicine",
+      "url": "https://feeds.nature.com/nm/rss/current",
+      "category": "醫",
+      "region": "global",
+      "channel": "rss",
+      "limit": 8,
+      "allowed_publishers": [
+        {
+          "name": "Nature Medicine",
+          "domains": [
+            "nature.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hk_gov_press",
+      "name": "香港政府新聞稿",
+      "url": "https://www.info.gov.hk/gia/rss/general_en.xml",
+      "category": "經",
+      "region": "HK",
+      "channel": "rss",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "香港政府",
+          "domains": [
+            "info.gov.hk",
+            "news.gov.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hk_health",
+      "name": "香港政府健康與社區",
+      "url": "https://www.news.gov.hk/en/categories/health/html/articlelist.rss.xml",
+      "category": "醫",
+      "region": "HK",
+      "channel": "rss",
+      "limit": 10,
+      "allowed_publishers": [
+        {
+          "name": "news.gov.hk",
+          "domains": [
+            "news.gov.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hkma_press",
+      "name": "香港金融管理局",
+      "url": "https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml",
+      "category": "經",
+      "region": "HK",
+      "channel": "rss",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "HKMA",
+          "domains": [
+            "hkma.gov.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fda_press",
+      "name": "FDA 新聞稿",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "category": "醫",
+      "region": "US",
+      "channel": "rss",
+      "limit": 10,
+      "allowed_publishers": [
+        {
+          "name": "FDA",
+          "domains": [
+            "fda.gov"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fda_medwatch",
+      "name": "FDA MedWatch",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml",
+      "category": "醫",
+      "region": "US",
+      "channel": "rss",
+      "limit": 10,
+      "allowed_publishers": [
+        {
+          "name": "FDA",
+          "domains": [
+            "fda.gov"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who_news",
+      "name": "WHO 官方新聞（可能陳舊）",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "category": "醫",
+      "region": "global",
+      "channel": "rss",
+      "limit": 10,
+      "allowed_publishers": [
+        {
+          "name": "WHO",
+          "domains": [
+            "who.int"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcsd_culture",
+      "name": "香港康文署（可能缺少日期）",
+      "url": "https://www.lcsd.gov.hk/en/emagazine/emag_rss.xml",
+      "category": "藝",
+      "region": "HK",
+      "channel": "rss",
+      "limit": 8,
+      "allowed_publishers": [
+        {
+          "name": "LCSD",
+          "domains": [
+            "lcsd.gov.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rthk_sport",
+      "name": "香港電台體育",
+      "url": "https://rthk.hk/rthk/news/rss/e_expressnews_esport.xml",
+      "category": "體",
+      "region": "HK",
+      "channel": "rss",
+      "limit": 10,
+      "allowed_publishers": [
+        {
+          "name": "RTHK",
+          "domains": [
+            "rthk.hk",
+            "rthk.org.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reuters_google",
+      "name": "Reuters 經 Google News 搜尋",
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "經",
+      "region": "global",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_culture_global",
+      "name": "全球文化權威來源搜尋",
+      "url": "https://news.google.com/rss/search?q=%28culture+education+heritage+policy%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "文",
+      "region": "global",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "BBC",
+          "aliases": [
+            "BBC News",
+            "BBC.com"
+          ],
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_sport_global",
+      "name": "全球體育治理權威來源搜尋",
+      "url": "https://news.google.com/rss/search?q=%28sport+governance+rights+Olympics%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "體",
+      "region": "global",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "BBC",
+          "aliases": [
+            "BBC News",
+            "BBC.com",
+            "BBC Sport"
+          ],
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_art_global",
+      "name": "全球藝術產業權威來源搜尋",
+      "url": "https://news.google.com/rss/search?q=%28art+film+music+industry+policy%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "藝",
+      "region": "global",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "BBC",
+          "aliases": [
+            "BBC News",
+            "BBC.com"
+          ],
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_medical_global",
+      "name": "全球醫療權威來源搜尋",
+      "url": "https://news.google.com/rss/search?q=%28phase+III+approval+public+health+insurance%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "醫",
+      "region": "global",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "BBC",
+          "aliases": [
+            "BBC News",
+            "BBC.com"
+          ],
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_tech_global",
+      "name": "全球科技權威來源搜尋",
+      "url": "https://news.google.com/rss/search?q=%28technology+science+AI+regulation%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "科",
+      "region": "global",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "BBC",
+          "aliases": [
+            "BBC News",
+            "BBC.com"
+          ],
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_economy_global",
+      "name": "全球宏觀經濟權威來源搜尋",
+      "url": "https://news.google.com/rss/search?q=%28central+bank+trade+economy+merger%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "經",
+      "region": "global",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "BBC",
+          "aliases": [
+            "BBC News",
+            "BBC.com"
+          ],
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_people_global",
+      "name": "全球Fashion產業治理權威來源搜尋",
+      "url": "https://news.google.com/rss/search?q=%28actor+musician+celebrity+court+contract%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "Fashion",
+      "region": "global",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "BBC",
+          "aliases": [
+            "BBC News",
+            "BBC.com"
+          ],
+          "domains": [
+            "bbc.com",
+            "bbc.co.uk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_culture_asia",
+      "name": "香港亞洲文化搜尋",
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28culture+education+heritage%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "category": "文",
+      "region": "Asia/HK",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "RTHK",
+          "aliases": [
+            "RTHK News",
+            "香港電台"
+          ],
+          "domains": [
+            "rthk.hk",
+            "rthk.org.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_sport_asia",
+      "name": "香港亞洲體育搜尋",
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28sport+governance+Olympics%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "category": "體",
+      "region": "Asia/HK",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "RTHK",
+          "aliases": [
+            "RTHK News",
+            "香港電台"
+          ],
+          "domains": [
+            "rthk.hk",
+            "rthk.org.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_art_asia",
+      "name": "香港亞洲藝術搜尋",
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28art+film+music+industry%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "category": "藝",
+      "region": "Asia/HK",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "RTHK",
+          "aliases": [
+            "RTHK News",
+            "香港電台"
+          ],
+          "domains": [
+            "rthk.hk",
+            "rthk.org.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_medical_asia",
+      "name": "香港亞洲醫療搜尋",
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28phase+III+approval+public+health+insurance%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "category": "醫",
+      "region": "Asia/HK",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "RTHK",
+          "aliases": [
+            "RTHK News",
+            "香港電台"
+          ],
+          "domains": [
+            "rthk.hk",
+            "rthk.org.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_tech_asia",
+      "name": "香港亞洲科技搜尋",
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28technology+science+AI+policy%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "category": "科",
+      "region": "Asia/HK",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "RTHK",
+          "aliases": [
+            "RTHK News",
+            "香港電台"
+          ],
+          "domains": [
+            "rthk.hk",
+            "rthk.org.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_economy_asia",
+      "name": "香港亞洲宏觀經濟搜尋",
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28central+bank+trade+economy+merger%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "category": "經",
+      "region": "Asia/HK",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "RTHK",
+          "aliases": [
+            "RTHK News",
+            "香港電台"
+          ],
+          "domains": [
+            "rthk.hk",
+            "rthk.org.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sector_people_asia",
+      "name": "香港亞洲Fashion產業治理搜尋",
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28actor+musician+court+contract%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "category": "Fashion",
+      "region": "Asia/HK",
+      "channel": "google_news",
+      "limit": 12,
+      "allowed_publishers": [
+        {
+          "name": "Reuters",
+          "domains": [
+            "reuters.com"
+          ]
+        },
+        {
+          "name": "RTHK",
+          "aliases": [
+            "RTHK News",
+            "香港電台"
+          ],
+          "domains": [
+            "rthk.hk",
+            "rthk.org.hk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trends_hk",
+      "name": "Google Trends HK 地區熱搜樣本",
+      "url": "https://trends.google.com/trending/rss?geo=HK",
+      "category": "文",
+      "region": "HK",
+      "channel": "trends",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "trends_us",
+      "name": "Google Trends US 地區熱搜樣本",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "category": "文",
+      "region": "US",
+      "channel": "trends",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "trends_gb",
+      "name": "Google Trends GB 地區熱搜樣本",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "category": "文",
+      "region": "GB",
+      "channel": "trends",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "trends_jp",
+      "name": "Google Trends JP 地區熱搜樣本",
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "category": "文",
+      "region": "JP",
+      "channel": "trends",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "trends_tw",
+      "name": "Google Trends TW 地區熱搜樣本",
+      "url": "https://trends.google.com/trending/rss?geo=TW",
+      "category": "文",
+      "region": "TW",
+      "channel": "trends",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "trends_sg",
+      "name": "Google Trends SG 地區熱搜樣本",
+      "url": "https://trends.google.com/trending/rss?geo=SG",
+      "category": "文",
+      "region": "SG",
+      "channel": "trends",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "reddit_world",
+      "name": "Reddit r/worldnews hot 社群觀察",
+      "url": "https://www.reddit.com/r/worldnews/hot.json?limit=12",
+      "rss_url": "https://www.reddit.com/r/worldnews/hot/.rss",
+      "category": "文",
+      "region": "global",
+      "channel": "reddit",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "reddit_technology",
+      "name": "Reddit r/technology hot 社群觀察",
+      "url": "https://www.reddit.com/r/technology/hot.json?limit=12",
+      "rss_url": "https://www.reddit.com/r/technology/hot/.rss",
+      "category": "科",
+      "region": "global",
+      "channel": "reddit",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "reddit_hk",
+      "name": "Reddit r/HongKong hot 社群觀察",
+      "url": "https://www.reddit.com/r/HongKong/hot.json?limit=12",
+      "rss_url": "https://www.reddit.com/r/HongKong/hot/.rss",
+      "category": "文",
+      "region": "HK",
+      "channel": "reddit",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "hn_top",
+      "name": "Hacker News top stories 社群觀察",
+      "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "category": "科",
+      "region": "global",
+      "channel": "hn",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "youtube_hk",
+      "name": "YouTube HK mostPopular 地區樣本",
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "category": "藝",
+      "region": "HK",
+      "channel": "youtube",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "youtube_us",
+      "name": "YouTube US mostPopular 地區樣本",
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "category": "藝",
+      "region": "US",
+      "channel": "youtube",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "youtube_gb",
+      "name": "YouTube GB mostPopular 地區樣本",
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "category": "藝",
+      "region": "GB",
+      "channel": "youtube",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "youtube_jp",
+      "name": "YouTube JP mostPopular 地區樣本",
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "category": "藝",
+      "region": "JP",
+      "channel": "youtube",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "youtube_tw",
+      "name": "YouTube TW mostPopular 地區樣本",
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "category": "藝",
+      "region": "TW",
+      "channel": "youtube",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "youtube_sg",
+      "name": "YouTube SG mostPopular 地區樣本",
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "category": "藝",
+      "region": "SG",
+      "channel": "youtube",
+      "limit": 8,
+      "allowed_publishers": []
+    },
+    {
+      "id": "threads_trends_global",
+      "name": "Threads 全球熱門話題公開搜尋樣本",
+      "url": "https://news.google.com/rss/search?q=%28Threads+OR+%22Threads+app%22%29+%28trending+OR+viral+OR+creator+economy%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "Fashion",
+      "region": "global",
+      "channel": "social_search",
+      "limit": 10,
+      "allowed_publishers": []
+    },
+    {
+      "id": "instagram_trends_global",
+      "name": "Instagram 全球熱門話題公開搜尋樣本",
+      "url": "https://news.google.com/rss/search?q=%28Instagram+OR+%22Instagram+Reels%22%29+%28trending+OR+viral+OR+fashion+OR+creator+economy%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "category": "Fashion",
+      "region": "global",
+      "channel": "social_search",
+      "limit": 10,
+      "allowed_publishers": []
+    }
   ]
 }
