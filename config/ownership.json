@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "ttl_days": 180,
+  "official_domains": [],
+  "entities": [
+    {
+      "name": "DFI Retail Group Holdings Limited",
+      "aliases": ["DFI Retail Group", "DFI", "Dairy Farm International", "牛奶國際", "牛奶公司"],
+      "label": "Jardine Matheson Holdings Limited（怡和控股）",
+      "chain": ["DFI Retail Group Holdings Limited", "Jardine Strategic Limited", "Jardine Matheson Holdings Limited"],
+      "ultimate_confirmed": true,
+      "official_domains": ["dfiretailgroup.com"],
+      "evidence": [{"url":"https://www.dfiretailgroup.com/media/ghcnfjfe/p260303.pdf","quote":"The parent company of the Group is Jardine Strategic Limited and the ultimate parent company is Jardine Matheson Holdings Limited (JMH).","as_of":"2026-03-03"}]
+    },
+    {
+      "name": "Mannings（萬寧，DFI自營品牌）",
+      "aliases": ["Mannings", "萬寧", "万宁"],
+      "label": "Jardine Matheson Holdings Limited（怡和控股）",
+      "chain": ["Mannings（萬寧，DFI自營品牌）", "DFI Retail Group Holdings Limited", "Jardine Strategic Limited", "Jardine Matheson Holdings Limited"],
+      "ultimate_confirmed": true,
+      "official_domains": ["jardines.com", "dfiretailgroup.com"],
+      "evidence": [
+        {"url":"https://www.jardines.com/our-portfolio/DFI-retail-group","quote":"Mannings in Hong Kong and Macau SARs.; Guardian in Brunei, Indonesia, Malaysia, Singapore and Vietnam.","as_of":"2025-12-31","relation_note":"Brand relationship; conservative portfolio anchor refreshed before use, not the legal name of a brand holding company."},
+        {"url":"https://www.dfiretailgroup.com/media/ghcnfjfe/p260303.pdf","quote":"The parent company of the Group is Jardine Strategic Limited and the ultimate parent company is Jardine Matheson Holdings Limited (JMH).","as_of":"2026-03-03"}
+      ]
+    },
+    {
+      "name": "YouTube",
+      "aliases": ["Youtube"],
+      "label": "未能確認最終控制方",
+      "chain": ["YouTube"],
+      "ultimate_confirmed": false,
+      "relation_note": "Official report places YouTube in Google Services; this evidence alone is not a complete legal ownership chain.",
+      "official_domains": ["abc.xyz"],
+      "evidence": [{"url":"https://abc.xyz/files/doc_financials/2026/q2/GOOG-10-Q-Q2-2026.pdf","quote":"Google Services includes products and services such as ... and YouTube.","as_of":"2026-06-30"}]
+    },
+    {
+      "name": "LinkedIn",
+      "aliases": ["領英"],
+      "label": "未能確認最終控制方",
+      "chain": ["LinkedIn", "Microsoft Corporation（已公告收購；非完整控制鏈）"],
+      "ultimate_confirmed": false,
+      "official_domains": ["blogs.microsoft.com"],
+      "evidence": [{"url":"https://blogs.microsoft.com/blog/2016/12/08/microsoft-and-linkedin-begin-journey-to-empower-professionals-around-the-world-to-achieve-more/","quote":"Microsoft announced it has completed the acquisition of LinkedIn","as_of":"2016-12-08"}]
+    },
+    {
+      "name": "Amazon Web Services (AWS)",
+      "aliases": ["Amazon Web Services", "AWS", "亞馬遜雲端服務"],
+      "label": "未能確認最終控制方",
+      "chain": ["Amazon Web Services (AWS)"],
+      "ultimate_confirmed": false,
+      "relation_note": "First-party Amazon business-unit page, not evidence of a complete ultimate-control chain.",
+      "official_domains": ["aboutamazon.com"],
+      "evidence": [{"url":"https://www.aboutamazon.com/what-we-do/amazon-web-services","quote":"In 2006, AWS was launched to rethink IT infrastructure completely","as_of":"2026-12-09"}]
+    }
+  ],
+  "excluded_from_dfi_current_control": ["Yonghui", "Robinsons Retail", "Singapore Food business", "Maxim's associates"],
+  "schema_note": "Each entity: name, aliases[], label, chain[], ultimate_confirmed boolean, official_domains[], evidence[{url,quote,as_of}]. Exact aliases only. Expired evidence is refreshed from official URL and its quote must still match; failures become needs_review. Corporate as_of is never replaced by fetched_at. Reporting segments, old acquisitions and associates do not prove ultimate control. PDF refresh uses pdftotext when available and fails closed otherwise."
+}
