@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "date": "2026-12-09",
+    "generated_at": "2026-12-09T08:00:00+08:00",
+    "last_successful_at": null,
+    "mode": "demo",
+    "ai_status": "demo",
+    "ai_model": "未使用（介面示例）",
+    "status": "demo",
+    "notice": "介面示例｜以下是假設情境，不是即時新聞。所有事件均為虛構；來源連結只展示一般來源頁，不是新聞或持股證據。",
+    "candidate_count": 7,
+    "selected_count": 7
+  },
+  "cards": [
+    {
+      "id": "demo-culture-01",
+      "category": "文",
+      "title": "假設：一座城市，把地方記憶開放給每一個人",
+      "summary": "介面示例：假設一所公共圖書館推出地方文獻數碼閱覽計劃，讓讀者在館外閱讀舊報與口述歷史。此計劃為虛構，連結僅通往一般來源頁。",
+      "why": "示意文化消息的閱讀角度：保存工作如何改變公眾接觸地方歷史的方式，以及哪些群體能使用新資源。",
+      "score": 8,
+      "source_type": "官方權威媒體",
+      "source_name": "假設情境・介面示例",
+      "url": "https://www.hkpl.gov.hk/",
+      "published_at": "2026-12-09T07:30:00+08:00",
+      "region": "香港（假設）",
+      "ownership": {
+        "label": "示例：公共文化機構（此處示意，未作當日核實）",
+        "status": "demo",
+        "chain": [],
+        "evidence": []
+      },
+      "capital_intent": {
+        "text": "示例推論：開放文獻可能擴大教育服務的接觸面；此處不涉及真實投資、交易或機構決策。",
+        "status": "demo"
+      }
+    },
+    {
+      "id": "demo-sport-01",
+      "category": "體",
+      "title": "假設：社區聯賽試行共享場地，讓夜間多一場比賽",
+      "summary": "介面示例：假設一個社區聯賽與場館合作，增加平日晚間的訓練時段，並公開場地使用名額。賽事與安排均為虛構。",
+      "why": "示意體育消息的公共價值：新增資源是否真正到達基層隊伍，以及場地安排如何影響參與門檻。",
+      "score": 8,
+      "source_type": "官方權威媒體",
+      "source_name": "假設情境・介面示例",
+      "url": "https://www.hksi.org.hk/",
+      "published_at": "2026-12-09T07:15:00+08:00",
+      "region": "香港（假設）",
+      "ownership": {
+        "label": "示例：主辦方及場館關係未確認",
+        "status": "demo",
+        "chain": [],
+        "evidence": []
+      },
+      "capital_intent": {
+        "text": "示例推論：共享時段可能提升場地使用率，並吸引社區贊助。這不是任何真實聯賽的商業計劃。",
+        "status": "demo"
+      }
+    },
+    {
+      "id": "demo-art-01",
+      "category": "藝",
+      "title": "假設：小型美術館交換藏品，展覽走進不同街區",
+      "summary": "介面示例：假設幾家小型美術館試行藏品互借，把同一主題的作品分散到不同街區展出。參與機構與展覽安排均為虛構。",
+      "why": "示意藝術消息的選題方式：借展協作如何改變策展成本，以及街區觀眾能否接觸更多作品。",
+      "score": 7,
+      "source_type": "官方權威媒體",
+      "source_name": "假設情境・介面示例",
+      "url": "https://www.lcsd.gov.hk/",
+      "published_at": "2026-12-09T07:00:00+08:00",
+      "region": "香港（假設）",
+      "ownership": {
+        "label": "示例：美術館營運與資助關係未確認",
+        "status": "demo",
+        "chain": [],
+        "evidence": []
+      },
+      "capital_intent": {
+        "text": "示例推論：互借模式可能降低單館策展成本，並擴大會員服務；未對真實機構作出判斷。",
+        "status": "demo"
+      }
+    },
+    {
+      "id": "demo-health-01",
+      "category": "醫",
+      "title": "假設：基層門診延長服務，先從下班後兩小時開始",
+      "summary": "介面示例：假設一組基層門診測試晚間預約，並定期公布候診時間。這不是實際醫療服務公告，讀者應向服務機構查詢真實安排。",
+      "why": "示意醫療消息的入選理由：服務時段改動是否減少就診障礙，以及資源是否足以支持新安排。",
+      "score": 9,
+      "source_type": "官方權威媒體",
+      "source_name": "假設情境・介面示例",
+      "url": "https://www.ha.org.hk/",
+      "published_at": "2026-12-09T06:45:00+08:00",
+      "region": "香港（假設）",
+      "ownership": {
+        "label": "示例：服務機構與營運關係未確認",
+        "status": "demo",
+        "chain": [],
+        "evidence": []
+      },
+      "capital_intent": {
+        "text": "示例推論：預約分流可能改變人手配置與服務成本。此處沒有真實服務效益數據，亦不提供醫療建議。",
+        "status": "demo"
+      }
+    },
+    {
+      "id": "demo-technology-01",
+      "category": "科",
+      "title": "假設：影音平台為粵語創作者試行小額訂閱工具",
+      "summary": "介面示例：假設 YouTube 為粵語創作者測試小額會員功能，討論集中於平台分成與觀眾付費習慣。功能與討論均為虛構，並非產品公告。",
+      "why": "示意平台消息的閱讀層次：功能變動如何影響創作者收入，以及平台在內容分發中的位置。",
+      "score": 9,
+      "source_type": "社交媒體熱話",
+      "source_name": "假設情境・介面示例",
+      "url": "https://www.youtube.com/",
+      "published_at": "2026-12-09T06:30:00+08:00",
+      "region": "全球（假設）",
+      "ownership": {
+        "label": "示例：Google → Alphabet（此處示意）",
+        "status": "demo",
+        "chain": ["YouTube（示例）", "Google（示例）", "Alphabet（示例）"],
+        "evidence": []
+      },
+      "capital_intent": {
+        "text": "示例推論：較低訂閱門檻可能增加付費轉換，並把創作者收入留在平台內。這不是已確認的產品策略。",
+        "status": "demo"
+      }
+    },
+    {
+      "id": "demo-economy-01",
+      "category": "經",
+      "title": "假設：零售集團整合會員，從一張社區購物清單開始",
+      "summary": "介面示例：假設 DFI 試行跨品牌會員清單，讓顧客合併附近商店的優惠資訊。安排完全虛構；連結僅供辨認一般來源頁。",
+      "why": "示意商業消息的追蹤方式：細小會員功能可能涉及資料整合、顧客留存，以及集團內部資源分配。",
+      "score": 8,
+      "source_type": "社交媒體熱話",
+      "source_name": "假設情境・介面示例",
+      "url": "https://www.dfiretailgroup.com/",
+      "published_at": "2026-12-09T06:15:00+08:00",
+      "region": "亞洲（假設）",
+      "ownership": {
+        "label": "示例：DFI → 怡和系（需當日核實）",
+        "status": "demo",
+        "chain": ["DFI（示例）", "怡和系（示例；需當日核實）"],
+        "evidence": []
+      },
+      "capital_intent": {
+        "text": "示例推論：整合會員入口可能減少獲客成本，並提高跨品牌購物比例。此處沒有真實交易或營運數據。",
+        "status": "demo"
+      }
+    },
+    {
+      "id": "demo-people-01",
+      "category": "藝人",
+      "title": "假設：一位音樂人自行發行新作，把首演留給小劇場",
+      "summary": "介面示例：假設一位未指名的音樂人自行發行作品，先在小劇場演出，再公開線上版本。人物、作品與演出均為虛構。",
+      "why": "示意藝人消息的選擇角度：發行方式如何改變作品的收入分配，以及演出與線上平台的關係。",
+      "score": 7,
+      "source_type": "社交媒體熱話",
+      "source_name": "假設情境・介面示例",
+      "url": "https://news.google.com/",
+      "published_at": "2026-12-09T06:00:00+08:00",
+      "region": "香港（假設）",
+      "ownership": {
+        "label": "示例：經理人、發行與版權關係未確認",
+        "status": "demo",
+        "chain": [],
+        "evidence": []
+      },
+      "capital_intent": {
+        "text": "示例推論：自行發行可能保留更多版權收益，但同時由創作者承擔推廣成本。此處不描述任何真實藝人。",
+        "status": "demo"
+      }
+    }
+  ],
+  "sources": [
+    {"id":"demo-public-library","name":"假設情境・介面示例","channel":"官方權威媒體","region":"香港（示例）","status":"demo","count":1,"url":"https://www.hkpl.gov.hk/","error":null},
+    {"id":"demo-sport","name":"假設情境・介面示例","channel":"官方權威媒體","region":"香港（示例）","status":"demo","count":1,"url":"https://www.hksi.org.hk/","error":null},
+    {"id":"demo-art","name":"假設情境・介面示例","channel":"官方權威媒體","region":"香港（示例）","status":"demo","count":1,"url":"https://www.lcsd.gov.hk/","error":null},
+    {"id":"demo-health","name":"假設情境・介面示例","channel":"官方權威媒體","region":"香港（示例）","status":"demo","count":1,"url":"https://www.ha.org.hk/","error":null},
+    {"id":"demo-platform","name":"假設情境・介面示例","channel":"社交媒體熱話","region":"全球（示例）","status":"demo","count":1,"url":"https://www.youtube.com/","error":null},
+    {"id":"demo-retail","name":"假設情境・介面示例","channel":"社交媒體熱話","region":"亞洲（示例）","status":"demo","count":1,"url":"https://www.dfiretailgroup.com/","error":null},
+    {"id":"demo-people","name":"假設情境・介面示例","channel":"社交媒體熱話","region":"香港（示例）","status":"demo","count":1,"url":"https://news.google.com/","error":null}
+  ],
+  "history": []
+}
