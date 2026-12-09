@@ -22,7 +22,7 @@ import feedparser
 import requests
 
 UTC = timezone.utc
-CATEGORIES = ["文", "體", "藝", "醫", "科", "經", "藝人"]
+CATEGORIES = ["文", "體", "藝", "醫", "科", "經", "Fashion"]
 MAX_BYTES = 4 * 1024 * 1024
 MAX_WORKERS = 6
 USER_AGENT = "MacroEye/1.0 (public RSS dashboard; bounded requests)"
@@ -206,7 +206,7 @@ def publisher_allowed(entry, source):
     """
     allow = source.get("allowed_publishers", [])
     if not allow:
-        return source.get("channel") in {"trends", "reddit", "hn", "youtube"}
+        return source.get("channel") in {"trends", "reddit", "hn", "youtube", "social_search"}
     if source.get("channel") == "google_news":
         publisher = entry.get("source", {})
         name = normalized_headline(publisher.get("title", ""))
@@ -230,7 +230,7 @@ def make_candidate(source, title, snippet, url, published, source_name=None):
     return {"id": hashlib.sha256(identity.encode()).hexdigest()[:20], "category": source["category"],
             "title": title, "snippet": text(snippet), "url": url, "published_at": iso(stamp),
             "source_id": source["id"], "source_name": text(source_name or source["name"], 150),
-            "source_type": "社交媒體熱話" if source["channel"] in {"trends", "reddit", "hn", "youtube"} else "官方權威媒體",
+            "source_type": "社交媒體熱話" if source["channel"] in {"trends", "reddit", "hn", "youtube", "social_search"} else "官方權威媒體",
             "region": source["region"], "channel": source["channel"]}
 
 
@@ -274,7 +274,7 @@ def fetch_source(source, now=None):
             report.update(status="needs_key", error="YOUTUBE_API_KEY_missing")
             return [], report
         dated, rejected = [], 0
-        if channel in {"rss", "google_news", "trends"}:
+        if channel in {"rss", "google_news", "trends", "social_search"}:
             candidates, dated, rejected = rss_candidates(source, http_bytes(source["url"]))
         elif channel == "reddit":
             global _REDDIT_PROBED

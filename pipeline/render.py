@@ -13,6 +13,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
 from .collectors import CATEGORIES, normalized_headline, normalized_url, parse_date, safe_url, text
+from .editor import FALLBACK_SCORE
 from .ownership import unresolved
 
 
@@ -52,7 +53,7 @@ def clean_data(value):
         if not isinstance(card, dict) or card.get("category") not in CATEGORIES or not safe_url(card.get("url", "")):
             continue
         score = card.get("score")
-        if isinstance(score, bool) or not isinstance(score, int) or not 7 <= score <= 10:
+        if isinstance(score, bool) or not isinstance(score, int) or not FALLBACK_SCORE <= score <= 10:
             continue
         if card.get("source_type") not in {"官方權威媒體", "社交媒體熱話"} or not parse_date(card.get("published_at")):
             continue
@@ -95,7 +96,7 @@ def clean_data(value):
         selected.append(card)
     data["cards"] = sorted(selected, key=lambda c: (CATEGORIES.index(c["category"]), -c["score"]))
     data.setdefault("meta", {})["selected_count"] = len(selected)
-    data["meta"]["selection_policy"] = {"minimum_score": 7, "per_category_limit": 2, "freshness_hours": 48, "future_tolerance_minutes": 15}
+    data["meta"]["selection_policy"] = {"minimum_score": 7, "fallback_score": FALLBACK_SCORE, "per_category_limit": 2, "freshness_hours": 48, "future_tolerance_minutes": 15}
     data.setdefault("sources", [])
     data.setdefault("history", [])
     return data
