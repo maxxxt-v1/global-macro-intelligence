@@ -8,9 +8,9 @@
     "ai_model": null,
     "status": "unavailable",
     "notice": "未設定 OPENROUTER_API_KEY；本次未進行 AI 編輯，保留上次成功快照。 尚無可保留的成功新聞卡；本頁不使用示例冒充即時資料。",
-    "candidate_count": 111,
+    "candidate_count": 109,
     "selected_count": 0,
-    "attempted_at": "2026-12-09T03:31:00.539830Z",
+    "attempted_at": "2026-12-09T03:31:45.271871Z",
     "ai_details": {
       "status": "needs_key",
       "attempts": [],
@@ -38,7 +38,7 @@
       "count": 12,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 31,
       "latest_published_at": "2026-12-09T02:54:35Z"
@@ -52,7 +52,7 @@
       "count": 12,
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 51,
       "latest_published_at": "2026-12-09T01:52:49Z"
@@ -66,7 +66,7 @@
       "count": 12,
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 21,
       "latest_published_at": "2026-12-09T02:45:21Z"
@@ -80,7 +80,7 @@
       "count": 12,
       "url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 59,
       "latest_published_at": "2026-12-09T00:07:34Z"
@@ -94,7 +94,7 @@
       "count": 1,
       "url": "https://feeds.nature.com/nm/rss/aop",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 8,
       "latest_published_at": "2026-12-09T00:00:00Z"
@@ -108,7 +108,7 @@
       "count": 1,
       "url": "https://feeds.nature.com/nm/rss/current",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 8,
       "latest_published_at": "2026-12-09T00:00:00Z"
@@ -122,10 +122,10 @@
       "count": 12,
       "url": "https://www.info.gov.hk/gia/rss/general_en.xml",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
-      "latest_published_at": "2026-12-09T03:15:00Z"
+      "latest_published_at": "2026-12-09T03:30:00Z"
     },
     {
       "id": "hk_health",
@@ -136,7 +136,7 @@
       "count": 5,
       "url": "https://www.news.gov.hk/en/categories/health/html/articlelist.rss.xml",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 20,
       "latest_published_at": "2026-12-07T16:00:00Z"
@@ -150,7 +150,7 @@
       "count": 2,
       "url": "https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 200,
       "latest_published_at": "2026-12-08T16:00:00Z"
@@ -164,7 +164,7 @@
       "count": 0,
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
       "error": "http_404",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "fda_medwatch",
@@ -175,7 +175,7 @@
       "count": 0,
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml",
       "error": "http_404",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "who_news",
@@ -186,7 +186,7 @@
       "count": 0,
       "url": "https://www.who.int/rss-feeds/news-english.xml",
       "error": "no_fresh_allowlisted_items_with_valid_dates",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 83,
       "latest_published_at": "2026-10-10T07:49:45Z"
@@ -200,7 +200,7 @@
       "count": 0,
       "url": "https://www.lcsd.gov.hk/en/emagazine/emag_rss.xml",
       "error": "no_fresh_allowlisted_items_with_valid_dates",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 15,
       "raw_count": 0
     },
@@ -213,7 +213,7 @@
       "count": 5,
       "url": "https://rthk.hk/rthk/news/rss/e_expressnews_esport.xml",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 20,
       "latest_published_at": "2026-12-09T00:05:08Z"
@@ -227,7 +227,7 @@
       "count": 12,
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
       "latest_published_at": "2026-12-09T02:44:48Z"
@@ -241,7 +241,7 @@
       "count": 5,
       "url": "https://news.google.com/rss/search?q=%28culture+education+heritage+policy%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
       "latest_published_at": "2026-12-08T13:29:03Z"
@@ -255,7 +255,7 @@
       "count": 0,
       "url": "https://news.google.com/rss/search?q=%28sport+governance+rights+Olympics%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
       "error": "no_fresh_allowlisted_items_with_valid_dates",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
       "latest_published_at": "2026-12-06T20:15:17Z"
@@ -269,7 +269,7 @@
       "count": 12,
       "url": "https://news.google.com/rss/search?q=%28art+film+music+industry+policy%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
       "latest_published_at": "2026-12-09T00:00:11Z"
@@ -283,7 +283,7 @@
       "count": 12,
       "url": "https://news.google.com/rss/search?q=%28phase+III+approval+public+health+insurance%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
       "latest_published_at": "2026-12-09T01:06:21Z"
@@ -297,7 +297,7 @@
       "count": 12,
       "url": "https://news.google.com/rss/search?q=%28technology+science+AI+regulation%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
       "latest_published_at": "2026-12-09T02:44:48Z"
@@ -311,7 +311,7 @@
       "count": 12,
       "url": "https://news.google.com/rss/search?q=%28central+bank+trade+economy+merger%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 3,
       "raw_count": 97,
       "latest_published_at": "2026-12-09T00:30:03Z"
@@ -325,7 +325,7 @@
       "count": 0,
       "url": "https://news.google.com/rss/search?q=%28actor+musician+celebrity+court+contract%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
       "error": "no_fresh_allowlisted_items_with_valid_dates",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
       "latest_published_at": "2026-12-06T08:05:22Z"
@@ -339,7 +339,7 @@
       "count": 1,
       "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28culture+education+heritage%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 83,
       "latest_published_at": "2026-12-07T12:42:26Z"
@@ -353,7 +353,7 @@
       "count": 3,
       "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28sport+governance+Olympics%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 14,
       "raw_count": 86,
       "latest_published_at": "2026-12-08T18:05:03Z"
@@ -367,7 +367,7 @@
       "count": 0,
       "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28art+film+music+industry%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
       "error": "no_fresh_allowlisted_items_with_valid_dates",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 94,
       "latest_published_at": "2026-11-11T08:00:00Z"
@@ -381,7 +381,7 @@
       "count": 12,
       "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28phase+III+approval+public+health+insurance%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 3,
       "raw_count": 97,
       "latest_published_at": "2026-12-09T02:30:19Z"
@@ -395,7 +395,7 @@
       "count": 12,
       "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28technology+science+AI+policy%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 1,
       "raw_count": 99,
       "latest_published_at": "2026-12-09T02:34:52Z"
@@ -409,7 +409,7 @@
       "count": 1,
       "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28central+bank+trade+economy+merger%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 7,
       "raw_count": 93,
       "latest_published_at": "2026-12-07T10:15:55Z"
@@ -423,7 +423,7 @@
       "count": 0,
       "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28actor+musician+court+contract%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
       "error": "no_fresh_allowlisted_items_with_valid_dates",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 100,
       "latest_published_at": "2026-11-23T02:11:00Z"
@@ -437,7 +437,7 @@
       "count": 8,
       "url": "https://trends.google.com/trending/rss?geo=HK",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 10,
       "latest_published_at": "2026-12-09T03:00:00Z"
@@ -451,7 +451,7 @@
       "count": 8,
       "url": "https://trends.google.com/trending/rss?geo=US",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 10,
       "latest_published_at": "2026-12-09T03:10:00Z"
@@ -465,7 +465,7 @@
       "count": 8,
       "url": "https://trends.google.com/trending/rss?geo=GB",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 10,
       "latest_published_at": "2026-12-09T02:50:00Z"
@@ -479,7 +479,7 @@
       "count": 8,
       "url": "https://trends.google.com/trending/rss?geo=JP",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 10,
       "latest_published_at": "2026-12-09T03:20:00Z"
@@ -493,7 +493,7 @@
       "count": 8,
       "url": "https://trends.google.com/trending/rss?geo=TW",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 10,
       "latest_published_at": "2026-12-09T03:20:00Z"
@@ -507,7 +507,7 @@
       "count": 8,
       "url": "https://trends.google.com/trending/rss?geo=SG",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 10,
       "latest_published_at": "2026-12-09T03:20:00Z"
@@ -521,7 +521,7 @@
       "count": 0,
       "url": "https://www.reddit.com/r/worldnews/hot.json?limit=12",
       "error": "REDDIT_ACCESS_TOKEN_missing; public_JSON_or_RSS_unavailable",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "reddit_technology",
@@ -532,7 +532,7 @@
       "count": 0,
       "url": "https://www.reddit.com/r/technology/hot.json?limit=12",
       "error": "REDDIT_ACCESS_TOKEN_missing; public_JSON_or_RSS_unavailable",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "reddit_hk",
@@ -543,7 +543,7 @@
       "count": 0,
       "url": "https://www.reddit.com/r/HongKong/hot.json?limit=12",
       "error": "REDDIT_ACCESS_TOKEN_missing; public_JSON_or_RSS_unavailable",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "hn_top",
@@ -554,7 +554,7 @@
       "count": 7,
       "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
       "error": "",
-      "fetched_at": "2026-12-09T03:31:00.539830Z",
+      "fetched_at": "2026-12-09T03:31:45.271871Z",
       "rejected_publishers": 0,
       "raw_count": 8,
       "latest_published_at": "2026-12-09T00:32:14Z"
@@ -568,7 +568,7 @@
       "count": 0,
       "url": "https://www.googleapis.com/youtube/v3/videos",
       "error": "YOUTUBE_API_KEY_missing",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "youtube_us",
@@ -579,7 +579,7 @@
       "count": 0,
       "url": "https://www.googleapis.com/youtube/v3/videos",
       "error": "YOUTUBE_API_KEY_missing",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "youtube_gb",
@@ -590,7 +590,7 @@
       "count": 0,
       "url": "https://www.googleapis.com/youtube/v3/videos",
       "error": "YOUTUBE_API_KEY_missing",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "youtube_jp",
@@ -601,7 +601,7 @@
       "count": 0,
       "url": "https://www.googleapis.com/youtube/v3/videos",
       "error": "YOUTUBE_API_KEY_missing",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "youtube_tw",
@@ -612,7 +612,7 @@
       "count": 0,
       "url": "https://www.googleapis.com/youtube/v3/videos",
       "error": "YOUTUBE_API_KEY_missing",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     },
     {
       "id": "youtube_sg",
@@ -623,7 +623,7 @@
       "count": 0,
       "url": "https://www.googleapis.com/youtube/v3/videos",
       "error": "YOUTUBE_API_KEY_missing",
-      "fetched_at": "2026-12-09T03:31:00.539830Z"
+      "fetched_at": "2026-12-09T03:31:45.271871Z"
     }
   ],
   "history": []
