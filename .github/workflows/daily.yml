@@ -1,0 +1,95 @@
+name: 每日觀局情報與 Pages 部署
+
+on:
+  schedule:
+    # GitHub cron 使用 UTC；香港 UTC+8，00:00 UTC = 08:00 香港時間。
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
+      - 'reports/**'
+      - 'TODO.md'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: global-macro-daily
+  cancel-in-progress: false
+
+jobs:
+  collect-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: 讀取程式碼及最後成功資料
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: 安裝固定版本套件
+        run: python -m pip install -r requirements.txt
+      - name: 安裝官方 PDF 證據擷取工具
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y poppler-utils
+          fi
+      - name: 執行單元測試
+        run: python -m pytest -q
+      - name: 抓取、免費 AI 編輯及靜態網頁生成
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          REDDIT_ACCESS_TOKEN: ${{ secrets.REDDIT_ACCESS_TOKEN }}
+        run: python -m pipeline.run
+      - name: 補上教學與下載範例
+        run: |
+          cp README.md site/README.md
+          cp fixtures/demo.json site/demo.json
+          test -s site/index.html
+          test -s site/data/latest.json
+          touch site/.nojekyll
+      - name: 保存快照以便下次故障時保留最後成功資料
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: 保存每日情報快照 [skip ci]'
+            git push origin HEAD:main
+          fi
+      - name: 設定 GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: 上載靜態網站
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: 上載診斷資料
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostics-${{ github.run_id }}
+          path: reports/
+          retention-days: 14
+          if-no-files-found: ignore
+
+  deploy:
+    needs: collect-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 發佈 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
