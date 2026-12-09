@@ -1,12 +1,12 @@
 'use strict';
 (() => {
-  const CATEGORIES = ['文', '體', '藝', '醫', '科', '經', '藝人'];
-  const LABELS = {'文':'文化觀察','體':'體育脈動','藝':'藝術現場','醫':'醫療健康','科':'科技前沿','經':'經濟動向','藝人':'藝人動態'};
-  const ENGLISH = {'文':'CULTURE','體':'SPORT','藝':'ART','醫':'HEALTH','科':'TECHNOLOGY','經':'ECONOMY','藝人':'PEOPLE'};
+  const CATEGORIES = ['文', '體', '藝', '醫', '科', '經', 'Fashion'];
+  const LABELS = {'文':'文化觀察','體':'體育脈動','藝':'藝術現場','醫':'醫療健康','科':'科技前沿','經':'經濟動向','Fashion':'Fashion焦點'};
+  const ENGLISH = {'文':'CULTURE','體':'SPORT','藝':'ART','醫':'HEALTH','科':'TECHNOLOGY','經':'ECONOMY','Fashion':'FASHION'};
   const SOURCE_TYPES = ['官方權威媒體', '社交媒體熱話'];
   const STATUS_LABELS = {demo:'示例（未連線）',live:'真實快照',ok:'正常',success:'成功',successful:'成功',completed:'已完成',ready:'已完成',partial:'部分成功',degraded:'部分來源異常',error:'失敗',failed:'失敗',failure:'失敗',disabled:'未啟用',unavailable:'不可用',fallback:'備援規則',not_configured:'未設定',skipped:'未執行',cached:'保留快照',verified:'已核實',unconfirmed:'未確認',unknown:'未知',rule_based:'規則評分',rules_only:'規則評分',enabled:'已設定',not_requested:'未要求使用',pending:'尚待處理'};
   Object.assign(STATUS_LABELS, {"needs_key": "需要金鑰", "no_candidates": "沒有合時候選", "retained": "保留上次快照", "stale": "資料陳舊", "ok": "正常", "partial": "部分成功", "degraded": "部分來源異常", "error": "失敗", "unavailable": "不可用", "skipped": "未執行", "demo": "介面示例", "lookup_error": "查詢失敗", "needs_review": "需要覆核", "not_applicable": "不適用"});
-  const CHANNEL_LABELS = {"rss": "權威 RSS", "google_news": "Google News 聚合", "trends": "Google 趨勢樣本", "reddit": "Reddit 社群樣本", "hn": "Hacker News 社群樣本", "youtube": "YouTube 分類榜樣本"};
+  const CHANNEL_LABELS = {"rss": "權威 RSS", "google_news": "Google News 聚合", "trends": "Google 趨勢樣本", "social_search": "Threads／Instagram 公開熱門搜尋樣本", "reddit": "Reddit 社群樣本", "hn": "Hacker News 社群樣本", "youtube": "YouTube 分類榜樣本"};
   const REGION_LABELS = {"global": "全球", "HK": "香港", "US": "美國", "GB": "英國", "JP": "日本", "TW": "台灣", "SG": "新加坡", "Asia/HK": "亞洲／香港"};
   const channelLabel = value => CHANNEL_LABELS[value] || value || "未分類";
   const regionLabel = value => REGION_LABELS[value] || value || "地區未提供";
@@ -143,7 +143,7 @@
       cards.forEach(card => container.append(renderCard(card, state.snapshot.meta.mode === 'demo')));
       const empty = el('div', 'section-empty');
       const rule = el('span', 'empty-rule'); rule.setAttribute('aria-hidden', 'true');
-      empty.append(rule, el('p', '', LABELS[category] + '暫無入選情報。'), el('span', '', '保留空白，等待值得閱讀的消息。'));
+      empty.append(rule, el('p', '', LABELS[category] + '目前沒有可用卡片。'), el('span', '', '正常 7 分以上；沒有時使用 5–6 分備援資訊。'));
       section.append(heading, container, empty); fragment.append(section);
     });
     $('sections-container').replaceChildren(fragment);
@@ -175,15 +175,15 @@
       const count = matches.filter(card => card.category === category).length;
       section.querySelector('[data-section-count]').textContent = str(count);
       const empty = section.querySelector('.section-empty'); empty.classList.toggle('hidden', count > 0);
-      empty.querySelector('p').textContent = categoryCards.length ? '目前篩選下沒有符合的' + LABELS[category] + '。' : LABELS[category] + '暫無入選情報。';
-      empty.querySelector('span:last-child').textContent = categoryCards.length ? '可調整來源或搜尋條件。' : '保留空白，等待值得閱讀的消息。';
+      empty.querySelector('p').textContent = categoryCards.length ? '目前篩選下沒有符合的' + LABELS[category] + '。' : LABELS[category] + '目前沒有可用卡片。';
+      empty.querySelector('span:last-child').textContent = categoryCards.length ? '可調整來源或搜尋條件。' : '正常 7 分以上；沒有時使用 5–6 分備援資訊。';
       section.querySelector('.section-cards').classList.toggle('single-card', count <= 1);
     });
     const readingCount = $('reading-count');
     readingCount.replaceChildren(document.createTextNode('正在閱讀 '), el('strong', '', visible.length), document.createTextNode(' / ' + state.cards.length + ' 則入選情報'));
     const filtered = state.category !== 'all' || state.query || state.sources.size !== SOURCE_TYPES.length;
     $('all-empty').classList.toggle('hidden', visible.length > 0);
-    setText('all-empty-copy', !state.cards.length ? '本期尚無入選情報。可閱讀示例，或稍後重新讀取最新快照。' : '沒有符合目前條件的情報。試試其他領域、開啟來源，或清除搜尋文字。');
+    setText('all-empty-copy', !state.cards.length ? '目前沒有可呈現的合規來源；下一次採集會繼續補齊各分類，不以虛構內容填充。' : '沒有符合目前條件的情報。試試其他領域、開啟來源，或清除搜尋文字。');
     $('clear-filters').classList.toggle('hidden', !filtered);
   }
   function renderSources() {
