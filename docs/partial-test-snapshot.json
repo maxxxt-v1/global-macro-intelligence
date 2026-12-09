@@ -1,0 +1,907 @@
+{
+  "meta": {
+    "date": "2026-12-09",
+    "generated_at": "2026-12-08T18:56:38.632414Z",
+    "last_successful_at": null,
+    "mode": "live",
+    "ai_status": "partial",
+    "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": "partial",
+    "notice": "部分 AI 批次成功；本頁為部分更新，上次完整成功時間不變。",
+    "candidate_count": 112,
+    "selected_count": 5,
+    "attempted_at": "2026-12-08T18:56:38.632414Z",
+    "ai_details": {
+      "status": "partial",
+      "models": [
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "google/gemma-4-31b-it:free",
+        "openrouter/free"
+      ],
+      "attempts": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "status": "ok",
+          "error": ""
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "status": "ok",
+          "error": ""
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "status": "error",
+          "error": "unsupported_entity"
+        },
+        {
+          "model": "google/gemma-4-31b-it:free",
+          "status": "error",
+          "error": "http_429"
+        },
+        {
+          "model": "openrouter/free",
+          "status": "error",
+          "error": "non_chinese_output"
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "status": "ok",
+          "error": ""
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "status": "ok",
+          "error": ""
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "status": "ok",
+          "error": ""
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "status": "ok",
+          "error": ""
+        }
+      ],
+      "batch_count": 7,
+      "successful_batches": 6,
+      "errors": [
+        "unsupported_entity",
+        "unsupported_entity",
+        "unsupported_numeric_fact",
+        "unsupported_entity",
+        "chat_request_failed",
+        "non_chinese_output",
+        "unsupported_entity",
+        "unsupported_entity",
+        "unsupported_numeric_fact"
+      ],
+      "rejected_items": 6
+    },
+    "selection_policy": {
+      "minimum_score": 7,
+      "per_category_limit": 2,
+      "freshness_hours": 48,
+      "future_tolerance_minutes": 15
+    }
+  },
+  "cards": [
+    {
+      "id": "65df5d513ea1890c7c81",
+      "source_type": "官方權威媒體",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzhReWQxeU1DeXJRNzQ4Ym1Ed3lGMHNSeGJhRXJKQ2gxZ2U5VVptY3JwSURrVGV2b0pwdVZJaEZ0NVNLSUt3SEl0SDRWdlpHbVVIUVpINk9pbGxDUDVLWjVoNVNkT2c5UDc1YS0zMmcyeDBVY0ZWaHRzQ0FEVFk4SWxvTWVMbmZmTzJnWFVPYjVna2UtM25xYjg1cHA4THlnZVRHMTRpSGUydkpDSVlF?oc=5",
+      "published_at": "2026-12-08T18:05:03Z",
+      "region": "Asia/HK",
+      "category": "體",
+      "score": 8,
+      "title": "阿爾及利亞貝拉夫當選ANOC主席 成首位非洲籍領袖",
+      "summary": "阿爾及利亞的貝拉夫當選國家奧林匹克委員會聯合會（ANOC）主席，成為首位擔任此職位的非洲人。",
+      "why": "ANOC統籌全球200多個國家奧委會，主席易人屬國際體育治理架構變革，具跨境制度影響。",
+      "score_reason": "國際體育組織最高領導層首次由非洲籍人士掌舵，標誌全球體育治理權力版圖轉移，符合8分跨境制度影響門檻。",
+      "commercial": false,
+      "entities": [
+        "ANOC",
+        "Reuters"
+      ],
+      "capital_intent": {
+        "text": "分析推論：非洲體育勢力崛起或有助重新分配國際賽事主辦權與資源，可能吸引更多贊助商關注非洲市場。",
+        "status": "inference",
+        "title": "微動作資本意圖"
+      },
+      "input_evidence": "Algeria's Berraf becomes first African elected ANOC president Reuters",
+      "material_validation": {
+        "grounding": "input_quote_and_numeric_checks",
+        "score_reason": "specific",
+        "traditional_chinese": true
+      },
+      "ownership": {
+        "label": "不適用",
+        "status": "not_applicable",
+        "chain": [],
+        "evidence": []
+      }
+    },
+    {
+      "id": "64c27e780831f986d6f4",
+      "source_type": "官方權威媒體",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
+      "published_at": "2026-12-07T06:27:00Z",
+      "region": "Asia/HK",
+      "category": "科",
+      "score": 8,
+      "title": "中國承諾現代化工廠 應對美貿易休戰即將到期",
+      "summary": "路透社報導，中國承諾推動工廠現代化升級，因應美中貿易休戰協議臨近到期，雙方貿易關係面臨新不確定性。",
+      "why": "涉及全球供應鏈重組、晶片禁令與貿易政策博弈，屬跨境制度與產業結構變化，符合科技類跨境影響門檻。",
+      "score_reason": "美中貿易休戰到期將直接影響全球半導體供應鏈、製造業遷移與科技產業資本配置，屬制度級跨境衝擊。",
+      "commercial": true,
+      "entities": [
+        "Reuters"
+      ],
+      "capital_intent": {
+        "text": "分析推論：可能涉及資源配置或市場定位調整；具體動機仍待企業公開資料。",
+        "status": "inference",
+        "title": "微動作資本意圖"
+      },
+      "input_evidence": "China pledges to modernise factories as US trade truce nears expiry Reuters",
+      "material_validation": {
+        "grounding": "input_quote_and_numeric_checks",
+        "score_reason": "specific",
+        "traditional_chinese": true
+      },
+      "ownership": {
+        "label": "未能確認最終控制方",
+        "status": "unresolved",
+        "chain": [],
+        "evidence": []
+      }
+    },
+    {
+      "id": "7612583e584143dfde91",
+      "source_type": "官方權威媒體",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckFDcE12cTh1U0NNNkFtMFotS3FfSTJCdUJMaDc1V2Q5MXlZbVMwQ0JsaUZnaXZvZzk1RE93LWFfZ2N5SU44aWRucmdWNDNzX25yT2lxZmRqWFdaLVI1TG5sNHQ3MVRDOEFpMUlQVXdMQW1PWXVmWGh1bVBndS1OWVhRbHY5dXVhVzFhclFvTkRIcC1rZFNqUUVORjQ4N1dyajZKY0dWQkY?oc=5",
+      "published_at": "2026-12-07T04:51:00Z",
+      "region": "Asia/HK",
+      "category": "科",
+      "score": 8,
+      "title": "中國商飛在航展簽下210架C919國內訂單",
+      "summary": "中國商用飛機有限責任公司（COMAC）在航展上達成210架C919窄體客機的國內訂單協議。",
+      "why": "關係中國民航供應鏈自主化、國際單邊壟斷格局的轉變，屬基礎運算能力與晶片禁令之外的高端製造戰略突破。",
+      "score_reason": "單一航展簽單210架，顯示國產大飛機商業化加速，對全球民航供應鏈與地緣科技競爭具制度級影響。",
+      "commercial": true,
+      "entities": [
+        "COMAC",
+        "C919"
+      ],
+      "capital_intent": {
+        "text": "分析推論：大單可能刺激國產航空供應鏈資本開支，並助推國家隊在國際租賃與售後市場佈局。",
+        "status": "inference",
+        "title": "微動作資本意圖"
+      },
+      "input_evidence": "Chinese planemaker COMAC strikes domestic deals for 210 C919 jets at air show",
+      "material_validation": {
+        "grounding": "input_quote_and_numeric_checks",
+        "score_reason": "specific",
+        "traditional_chinese": true
+      },
+      "ownership": {
+        "label": "未能確認最終控制方",
+        "status": "unresolved",
+        "chain": [],
+        "evidence": [],
+        "other_entities": [
+          {
+            "entity": "C919",
+            "label": "未能確認最終控制方",
+            "status": "single_source",
+            "chain": [
+              "C919"
+            ],
+            "evidence": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "fb6d737a5a65e0f0a27e",
+      "source_type": "官方權威媒體",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaXVaeTFSRVdUbThwN2VxdWE3WVJ6Q2hrbVA2WkRKc085bUZZaXRleW82RlUzdVlGVUlRbnhiM0lZY19DYWV0MnVMQkdnOGJvSkx3ZDJFT2VJUGlic3NtVlFfRmRMTktvOVJ4c3I0cmtnVS1iSUJtX3Y3RFpMZkJwX2lKckxhTjRRYm5iemRCaXFHNDBTNFdOdVhwRlZwbkphS3poa1AyMHNoR0QzSDI4bWZkck0tOG5KVFdEREgwc2Z6dG53akxTYg?oc=5",
+      "published_at": "2026-12-08T05:49:30Z",
+      "region": "global",
+      "category": "經",
+      "score": 8,
+      "title": "南韓NHN Payco資料外洩 逾600萬用戶個資受影響",
+      "summary": "南韓支付平臺NHN Payco承認資料外洩，約600萬用戶個人資訊遭洩露。",
+      "why": "大規模個資外洩觸發跨境監管關注，影響金融科技信任與數位經濟安全，具制度性公共影響。",
+      "score_reason": "涉及超過600萬用戶個資，將引發南韓及國際資安法規檢視，屬跨境制度影響。",
+      "commercial": true,
+      "entities": [
+        "NHN Payco",
+        "Reuters"
+      ],
+      "capital_intent": {
+        "text": "分析推論：資安事件可能迫使金融科技業者增加合規投資，或有助監管科技與網安保險需求上升。",
+        "status": "inference",
+        "title": "微動作資本意圖"
+      },
+      "input_evidence": "South Korea's NHN Payco says data breach exposed personal information of about 6 million users Reuters",
+      "material_validation": {
+        "grounding": "input_quote_and_numeric_checks",
+        "score_reason": "specific",
+        "traditional_chinese": true
+      },
+      "ownership": {
+        "label": "未能確認最終控制方",
+        "status": "unresolved",
+        "chain": [],
+        "evidence": [],
+        "other_entities": [
+          {
+            "entity": "Reuters",
+            "label": "未能確認最終控制方",
+            "status": "unresolved",
+            "chain": [],
+            "evidence": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "d9e32d599b563e0ecffe",
+      "source_type": "官方權威媒體",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0YtOGdnQVlESHl1Mms0Q1M2bkV4QTViNjNMM2xRZjFKcnhpdURBWnFGazdNSWRIWS1qVUFuSUhpbUlRMHJvQ3FJd0M5TjhuYlVocFF1WVIyeHp1VW1DeDVnREZVRGNDQzBCUGllMVg1SVp3bHpGQ3FYeUhFV2stTVRfM0doQTJOMUhFTURfSTdQZzlFZ0tUNDNlMmtWdVdFeHM3YS1CdlpsWl9PS3FzMkZ0blY3QQ?oc=5",
+      "published_at": "2026-12-07T18:50:57Z",
+      "region": "global",
+      "category": "經",
+      "score": 7,
+      "title": "SM Energy以20億美元出售南德州資產予BKV旗下單位",
+      "summary": "SM Energy完成南德州油氣資產出售，交易金額達20億美元，買方為BKV子公司。",
+      "why": "大型能源資產交易反映產業整併與供應鏈資金流向，具跨境資本配置意義。",
+      "score_reason": "20億美元規模交易顯示能源產業資產重組與資本流動，屬供應鏈與資本市場制度層面影響。",
+      "commercial": true,
+      "entities": [
+        "SM Energy",
+        "BKV",
+        "Reuters"
+      ],
+      "capital_intent": {
+        "text": "分析推論：交易或有助BKV擴大產能佈局，同時釋放SM Energy資金用於股東回報或轉型投資。",
+        "status": "inference",
+        "title": "微動作資本意圖"
+      },
+      "input_evidence": "SM Energy exits South Texas with $2 billion asset sale to BKV unit Reuters",
+      "material_validation": {
+        "grounding": "input_quote_and_numeric_checks",
+        "score_reason": "specific",
+        "traditional_chinese": true
+      },
+      "ownership": {
+        "label": "未能確認最終控制方",
+        "status": "lookup_error",
+        "chain": [],
+        "evidence": [],
+        "other_entities": [
+          {
+            "entity": "BKV",
+            "label": "未能確認最終控制方",
+            "status": "lookup_error",
+            "chain": [],
+            "evidence": []
+          },
+          {
+            "entity": "Reuters",
+            "label": "未能確認最終控制方",
+            "status": "unresolved",
+            "chain": [],
+            "evidence": []
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "bbc_world",
+      "name": "BBC World",
+      "channel": "rss",
+      "region": "global",
+      "status": "ok",
+      "count": 12,
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 31,
+      "latest_published_at": "2026-12-08T18:23:44Z"
+    },
+    {
+      "id": "bbc_business",
+      "name": "BBC Business",
+      "channel": "rss",
+      "region": "global",
+      "status": "ok",
+      "count": 12,
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 48,
+      "latest_published_at": "2026-12-08T17:54:28Z"
+    },
+    {
+      "id": "bbc_technology",
+      "name": "BBC Technology",
+      "channel": "rss",
+      "region": "global",
+      "status": "ok",
+      "count": 9,
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 21,
+      "latest_published_at": "2026-12-08T17:47:05Z"
+    },
+    {
+      "id": "bbc_sports",
+      "name": "BBC Sport",
+      "channel": "rss",
+      "region": "global",
+      "status": "ok",
+      "count": 12,
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 65,
+      "latest_published_at": "2026-12-08T18:38:32Z"
+    },
+    {
+      "id": "nature_medicine_aop",
+      "name": "Nature Medicine AOP",
+      "channel": "rss",
+      "region": "global",
+      "status": "error",
+      "count": 0,
+      "url": "https://feeds.nature.com/nm/rss/aop",
+      "error": "too_many_redirects",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "nature_medicine_current",
+      "name": "Nature Medicine",
+      "channel": "rss",
+      "region": "global",
+      "status": "error",
+      "count": 0,
+      "url": "https://feeds.nature.com/nm/rss/current",
+      "error": "too_many_redirects",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "hk_gov_press",
+      "name": "香港政府新聞稿",
+      "channel": "rss",
+      "region": "HK",
+      "status": "ok",
+      "count": 12,
+      "url": "https://www.info.gov.hk/gia/rss/general_en.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-08T17:00:00Z"
+    },
+    {
+      "id": "hk_health",
+      "name": "香港政府健康與社區",
+      "channel": "rss",
+      "region": "HK",
+      "status": "ok",
+      "count": 5,
+      "url": "https://www.news.gov.hk/en/categories/health/html/articlelist.rss.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 20,
+      "latest_published_at": "2026-12-07T16:00:00Z"
+    },
+    {
+      "id": "hkma_press",
+      "name": "香港金融管理局",
+      "channel": "rss",
+      "region": "HK",
+      "status": "ok",
+      "count": 1,
+      "url": "https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 200,
+      "latest_published_at": "2026-12-07T16:00:00Z"
+    },
+    {
+      "id": "fda_press",
+      "name": "FDA 新聞稿",
+      "channel": "rss",
+      "region": "US",
+      "status": "stale",
+      "count": 0,
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "error": "no_fresh_allowlisted_items_with_valid_dates",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 20,
+      "latest_published_at": "2026-12-03T16:11:03Z"
+    },
+    {
+      "id": "fda_medwatch",
+      "name": "FDA MedWatch",
+      "channel": "rss",
+      "region": "US",
+      "status": "ok",
+      "count": 2,
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 20,
+      "latest_published_at": "2026-12-07T05:00:00Z"
+    },
+    {
+      "id": "who_news",
+      "name": "WHO 官方新聞（可能陳舊）",
+      "channel": "rss",
+      "region": "global",
+      "status": "stale",
+      "count": 0,
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "error": "no_fresh_allowlisted_items_with_valid_dates",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 83,
+      "latest_published_at": "2026-10-10T07:49:45Z"
+    },
+    {
+      "id": "lcsd_culture",
+      "name": "香港康文署（可能缺少日期）",
+      "channel": "rss",
+      "region": "HK",
+      "status": "stale",
+      "count": 0,
+      "url": "https://www.lcsd.gov.hk/en/emagazine/emag_rss.xml",
+      "error": "no_fresh_allowlisted_items_with_valid_dates",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 13,
+      "raw_count": 0
+    },
+    {
+      "id": "rthk_sport",
+      "name": "香港電台體育",
+      "channel": "rss",
+      "region": "HK",
+      "status": "ok",
+      "count": 8,
+      "url": "https://rthk.hk/rthk/news/rss/e_expressnews_esport.xml",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 20,
+      "latest_published_at": "2026-12-08T05:21:22Z"
+    },
+    {
+      "id": "reuters_google",
+      "name": "Reuters 經 Google News 搜尋",
+      "channel": "google_news",
+      "region": "global",
+      "status": "ok",
+      "count": 12,
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-08T18:48:43Z"
+    },
+    {
+      "id": "sector_culture_global",
+      "name": "全球文化權威來源搜尋",
+      "channel": "google_news",
+      "region": "global",
+      "status": "ok",
+      "count": 5,
+      "url": "https://news.google.com/rss/search?q=%28culture+education+heritage+policy%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-08T13:29:03Z"
+    },
+    {
+      "id": "sector_sport_global",
+      "name": "全球體育治理權威來源搜尋",
+      "channel": "google_news",
+      "region": "global",
+      "status": "ok",
+      "count": 1,
+      "url": "https://news.google.com/rss/search?q=%28sport+governance+rights+Olympics%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-07T21:32:53Z"
+    },
+    {
+      "id": "sector_art_global",
+      "name": "全球藝術產業權威來源搜尋",
+      "channel": "google_news",
+      "region": "global",
+      "status": "ok",
+      "count": 12,
+      "url": "https://news.google.com/rss/search?q=%28art+film+music+industry+policy%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-08T18:23:44Z"
+    },
+    {
+      "id": "sector_medical_global",
+      "name": "全球醫療權威來源搜尋",
+      "channel": "google_news",
+      "region": "global",
+      "status": "ok",
+      "count": 12,
+      "url": "https://news.google.com/rss/search?q=%28phase+III+approval+public+health+insurance%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-08T18:01:09Z"
+    },
+    {
+      "id": "sector_tech_global",
+      "name": "全球科技權威來源搜尋",
+      "channel": "google_news",
+      "region": "global",
+      "status": "ok",
+      "count": 12,
+      "url": "https://news.google.com/rss/search?q=%28technology+science+AI+regulation%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-08T18:27:32Z"
+    },
+    {
+      "id": "sector_economy_global",
+      "name": "全球宏觀經濟權威來源搜尋",
+      "channel": "google_news",
+      "region": "global",
+      "status": "ok",
+      "count": 12,
+      "url": "https://news.google.com/rss/search?q=%28central+bank+trade+economy+merger%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 3,
+      "raw_count": 97,
+      "latest_published_at": "2026-12-08T17:17:19Z"
+    },
+    {
+      "id": "sector_people_global",
+      "name": "全球Fashion產業治理權威來源搜尋",
+      "channel": "google_news",
+      "region": "global",
+      "status": "stale",
+      "count": 0,
+      "url": "https://news.google.com/rss/search?q=%28actor+musician+celebrity+court+contract%29+%28site%3Areuters.com+OR+site%3Abbc.com%29&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "no_fresh_allowlisted_items_with_valid_dates",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-06T08:05:22Z"
+    },
+    {
+      "id": "sector_culture_asia",
+      "name": "香港亞洲文化搜尋",
+      "channel": "google_news",
+      "region": "Asia/HK",
+      "status": "ok",
+      "count": 1,
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28culture+education+heritage%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 79,
+      "latest_published_at": "2026-12-07T12:42:26Z"
+    },
+    {
+      "id": "sector_sport_asia",
+      "name": "香港亞洲體育搜尋",
+      "channel": "google_news",
+      "region": "Asia/HK",
+      "status": "ok",
+      "count": 4,
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28sport+governance+Olympics%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 15,
+      "raw_count": 85,
+      "latest_published_at": "2026-12-08T18:05:03Z"
+    },
+    {
+      "id": "sector_art_asia",
+      "name": "香港亞洲藝術搜尋",
+      "channel": "google_news",
+      "region": "Asia/HK",
+      "status": "stale",
+      "count": 0,
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28art+film+music+industry%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "error": "no_fresh_allowlisted_items_with_valid_dates",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 99,
+      "latest_published_at": "2026-11-11T08:00:00Z"
+    },
+    {
+      "id": "sector_medical_asia",
+      "name": "香港亞洲醫療搜尋",
+      "channel": "google_news",
+      "region": "Asia/HK",
+      "status": "ok",
+      "count": 9,
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28phase+III+approval+public+health+insurance%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 3,
+      "raw_count": 97,
+      "latest_published_at": "2026-12-08T14:19:40Z"
+    },
+    {
+      "id": "sector_tech_asia",
+      "name": "香港亞洲科技搜尋",
+      "channel": "google_news",
+      "region": "Asia/HK",
+      "status": "ok",
+      "count": 12,
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28technology+science+AI+policy%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-12-08T16:48:47Z"
+    },
+    {
+      "id": "sector_economy_asia",
+      "name": "香港亞洲宏觀經濟搜尋",
+      "channel": "google_news",
+      "region": "Asia/HK",
+      "status": "ok",
+      "count": 3,
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28central+bank+trade+economy+merger%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 7,
+      "raw_count": 93,
+      "latest_published_at": "2026-12-07T22:09:16Z"
+    },
+    {
+      "id": "sector_people_asia",
+      "name": "香港亞洲Fashion產業治理搜尋",
+      "channel": "google_news",
+      "region": "Asia/HK",
+      "status": "stale",
+      "count": 0,
+      "url": "https://news.google.com/rss/search?q=%28Hong+Kong+Asia%29+%28actor+musician+court+contract%29+%28site%3Areuters.com+OR+site%3Arthk.hk%29&hl=en-US&gl=HK&ceid=HK%3Aen",
+      "error": "no_fresh_allowlisted_items_with_valid_dates",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 100,
+      "latest_published_at": "2026-11-23T02:11:00Z"
+    },
+    {
+      "id": "trends_hk",
+      "name": "Google Trends HK 地區熱搜樣本",
+      "channel": "trends",
+      "region": "HK",
+      "status": "ok",
+      "count": 8,
+      "url": "https://trends.google.com/trending/rss?geo=HK",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 10,
+      "latest_published_at": "2026-12-08T15:40:00Z"
+    },
+    {
+      "id": "trends_us",
+      "name": "Google Trends US 地區熱搜樣本",
+      "channel": "trends",
+      "region": "US",
+      "status": "ok",
+      "count": 8,
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 10,
+      "latest_published_at": "2026-12-08T18:10:00Z"
+    },
+    {
+      "id": "trends_gb",
+      "name": "Google Trends GB 地區熱搜樣本",
+      "channel": "trends",
+      "region": "GB",
+      "status": "ok",
+      "count": 8,
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 10,
+      "latest_published_at": "2026-12-08T18:40:00Z"
+    },
+    {
+      "id": "trends_jp",
+      "name": "Google Trends JP 地區熱搜樣本",
+      "channel": "trends",
+      "region": "JP",
+      "status": "ok",
+      "count": 8,
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 10,
+      "latest_published_at": "2026-12-08T18:00:00Z"
+    },
+    {
+      "id": "trends_tw",
+      "name": "Google Trends TW 地區熱搜樣本",
+      "channel": "trends",
+      "region": "TW",
+      "status": "ok",
+      "count": 8,
+      "url": "https://trends.google.com/trending/rss?geo=TW",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 10,
+      "latest_published_at": "2026-12-08T18:20:00Z"
+    },
+    {
+      "id": "trends_sg",
+      "name": "Google Trends SG 地區熱搜樣本",
+      "channel": "trends",
+      "region": "SG",
+      "status": "ok",
+      "count": 8,
+      "url": "https://trends.google.com/trending/rss?geo=SG",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 10,
+      "latest_published_at": "2026-12-08T18:10:00Z"
+    },
+    {
+      "id": "reddit_world",
+      "name": "Reddit r/worldnews hot 社群觀察",
+      "channel": "reddit",
+      "region": "global",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.reddit.com/r/worldnews/hot.json?limit=12",
+      "error": "REDDIT_ACCESS_TOKEN_missing; public_JSON_or_RSS_unavailable",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "reddit_technology",
+      "name": "Reddit r/technology hot 社群觀察",
+      "channel": "reddit",
+      "region": "global",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.reddit.com/r/technology/hot.json?limit=12",
+      "error": "REDDIT_ACCESS_TOKEN_missing; public_JSON_or_RSS_unavailable",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "reddit_hk",
+      "name": "Reddit r/HongKong hot 社群觀察",
+      "channel": "reddit",
+      "region": "HK",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.reddit.com/r/HongKong/hot.json?limit=12",
+      "error": "REDDIT_ACCESS_TOKEN_missing; public_JSON_or_RSS_unavailable",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "hn_top",
+      "name": "Hacker News top stories 社群觀察",
+      "channel": "hn",
+      "region": "global",
+      "status": "ok",
+      "count": 8,
+      "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "error": "",
+      "fetched_at": "2026-12-08T18:56:38.632414Z",
+      "rejected_publishers": 0,
+      "raw_count": 8,
+      "latest_published_at": "2026-12-08T18:09:27Z"
+    },
+    {
+      "id": "youtube_hk",
+      "name": "YouTube HK mostPopular 地區樣本",
+      "channel": "youtube",
+      "region": "HK",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "error": "YOUTUBE_API_KEY_missing",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "youtube_us",
+      "name": "YouTube US mostPopular 地區樣本",
+      "channel": "youtube",
+      "region": "US",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "error": "YOUTUBE_API_KEY_missing",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "youtube_gb",
+      "name": "YouTube GB mostPopular 地區樣本",
+      "channel": "youtube",
+      "region": "GB",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "error": "YOUTUBE_API_KEY_missing",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "youtube_jp",
+      "name": "YouTube JP mostPopular 地區樣本",
+      "channel": "youtube",
+      "region": "JP",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "error": "YOUTUBE_API_KEY_missing",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "youtube_tw",
+      "name": "YouTube TW mostPopular 地區樣本",
+      "channel": "youtube",
+      "region": "TW",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "error": "YOUTUBE_API_KEY_missing",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    },
+    {
+      "id": "youtube_sg",
+      "name": "YouTube SG mostPopular 地區樣本",
+      "channel": "youtube",
+      "region": "SG",
+      "status": "needs_key",
+      "count": 0,
+      "url": "https://www.googleapis.com/youtube/v3/videos",
+      "error": "YOUTUBE_API_KEY_missing",
+      "fetched_at": "2026-12-08T18:56:38.632414Z"
+    }
+  ],
+  "history": []
+}
